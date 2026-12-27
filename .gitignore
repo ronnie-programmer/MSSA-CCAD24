@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+.vscode/
+.DS_Store
+*.user
+.claude/
+
+# personal notes - never publish
+CCAD24_Week4_Catchup_*.md
+*_Catchup_*.md
